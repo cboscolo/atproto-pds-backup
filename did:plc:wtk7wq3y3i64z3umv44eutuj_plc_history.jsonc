@@ -70,3 +70,25 @@
     "atproto": "did:key:zQ3shb54hTooamG8BmJ8gVa9K5pbZcaAweBKqfGwT7X9F92mZ"
   }
 }
+{
+  "alsoKnownAs": [
+    "at://boscolo.co"
+  ],
+  "prev": "bafyreickksplwuioegws42byxnzyjafgrf72h3ykr4mxxjphakw2gvoiwq",
+  "rotationKeys": [
+    "did:key:zQ3shhCGUqDKjStzuDxPkTxN6ujddP4RkEKJJouJGRRkaLGbg",
+    "did:key:zQ3shpKnbdPx3g3CmPf5cRVTPe1HtSwVn5ish3wSnDPQCbLJK"
+  ],
+  "services": {
+    "atproto_pds": {
+      "endpoint": "https://inkcap.us-east.host.bsky.network",
+      "type": "AtprotoPersonalDataServer"
+    }
+  },
+  "sig": "1xPtp4r9f_DEbr8rbF3hciEX3oHXjgi4CxKSSqnRb1l3bQj3RH-5sacjb708rpfB2CGeiwWigkAV1GLkrSxW9w",
+  "type": "plc_operation",
+  "verificationMethods": {
+    "atproto": "did:key:zQ3shb54hTooamG8BmJ8gVa9K5pbZcaAweBKqfGwT7X9F92mZ",
+    "atproto_kem": "did:key:zDnaeo43k4wRmDMFK2vmomnWXEGPA4ugeGJ8vWMKivjiCBHoz"
+  }
+}
